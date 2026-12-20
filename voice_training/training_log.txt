@@ -1,7 +1,0 @@
-[2026-12-19 16:04:25] Arquivo de áudio original movido para a área de treinamento.
-[2026-12-19 16:04:25] Iniciando extração de metadados do áudio.
-[2026-12-19 16:04:25] Metadados de timbre e frequência capturados com sucesso.
-[2026-12-19 16:04:25] Pipeline de treinamento configurado.
-[2026-12-19 16:04:25] Passo 1: Normalizando níveis de áudio...
-[2026-12-19 16:04:25] Passo 2: Gerando segmentos de amostra para o modelo...
-[2026-12-19 16:04:25] Passo 3: Aguardando autorização de processamento externo.

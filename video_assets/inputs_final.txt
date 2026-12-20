@@ -1,3 +1,0 @@
-file='video_ant_0.mp4'
-file='video_ant_1.mp4'
-file='video_ant_2.mp4'
