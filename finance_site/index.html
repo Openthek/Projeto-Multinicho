@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finanças Inteligentes - Planejamento e Investimentos</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Finanças Inteligentes</h1>
+    <div class="ad-slot" style="max-width: 728px; height: 90px; background: #eee; margin: 10px auto; border: 1px dashed #ccc; display: flex; align-items: center; justify-content: center; font-size: 0.8em; color: #666;">
+        [Espaço para Anúncio Google AdSense - Banner Superior]
+    </div>
+        <nav>
+            <ul>
+                <li><a href="#calculadoras">Calculadoras</a></li>
+                <li><a href="#opcoes">Opções de Investimento</a></li>
+                <li><a href="#blog">Blog</a></li>
+            </ul>
+        </nav>
+<div class="ad-slot" style="max-width: 728px; height: 90px; background: #eee; margin: 10px auto; border: 1px dashed #ccc; display: flex; align-items: center; justify-content: center; font-size: 0.8em; color: #666;">
+    [Espaço para Anúncio Google AdSense - Banner Superior]
+</div>
+
+    <main>
+        <section id="calculadoras">
+            <h2>Calculadoras de Investimento</h2>
+            <p>Simule seus ganhos e planeje seu futuro financeiro com precisão.</p>
+            <div class="calculator-box">
+                <h3>Simulador de Juros Compostos e Aportes</h3>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                    <div>
+                        <label>Capital Inicial (R$)</label>
+                        <input type="number" id="capital" placeholder="Ex: 1000" style="width: 100%;">
+                    </div>
+                    <div>
+                        <label>Aporte Mensal (R$)</label>
+                        <input type="number" id="investimento_mensal" placeholder="Ex: 500" style="width: 100%;">
+                    </div>
+                    <div>
+                        <label>Taxa Anual (%)</label>
+                        <input type="number" id="taxa" placeholder="Ex: 12" style="width: 100%;">
+                    </div>
+                    <div>
+                        <label>Tempo (Anos)</label>
+                        <input type="number" id="tempo" placeholder="Ex: 10" style="width: 100%;">
+                    </div>
+                </div>
+                <button onclick="calcularJuros()" style="margin-top: 10px;">Calcular Montante</button>
+                <h4 id="resultado" style="margin-top: 20px; text-align: center; color: #27ae60; font-size: 1.5em;"></h4>
+            </div>
+        </section>
+
+        <section id="opcoes">
+            <h2>Opções de Investimento</h2>
+            <p>Comparativo de ativos populares para análise de risco e retorno esperado.</p>
+            <table id="investimentos-table" style="width: 100%; border-collapse: collapse; margin-top: 20px; font-size: 0.9em; background: white;">
+                <thead style="background-color: #2c3e50; color: white;">
+                    <tr>
+                        <th style="padding: 10px; border: 1px solid #ddd;">Investimento</th>
+                        <th style="padding: 10px; border: 1px solid #ddd;">Rendimento Est.</th>
+                        <th style="padding: 10px; border: 1px solid #ddd;">Risco</th>
+                        <th style="padding: 10px; border: 1px solid #ddd;">Isento</th>
+                        <th style="padding: 10px; border: 1px solid #ddd;">FGC</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr style="background-color: #f9f9f9;"><td style="padding: 10px; border: 1px solid #ddd;">Tesouro Selic</td><td style="padding: 10px; border: 1px solid #ddd;">~0,8% ao mês</td><td style="padding: 10px; border: 1px solid #ddd;">Baixo</td><td style="padding: 10px; border: 1px solid #ddd;">Sim</td><td style="padding: 10px; border: 1px solid #ddd;">Governo</td></tr>
+                    <tr style="background-color: #ffffff;"><td style="padding: 10px; border: 1px solid #ddd;">Tesouro IPCA+</td><td style="padding: 10px; border: 1px solid #ddd;">~0,6% + Inflação</td><td style="padding: 10px; border: 1px solid #ddd;">Baixo</td><td style="padding: 10px; border: 1px solid #ddd;">Sim</td><td style="padding: 10px; border: 1px solid #ddd;">Governo</td></tr>
+                    <tr style="background-color: #f9f9f9;"><td style="padding: 10px; border: 1px solid #ddd;">Tesouro Pré-fixado</td><td style="padding: 10px; border: 1px solid #ddd;">~1,0% ao mês</td><td style="padding: 10px; border: 1px solid #ddd;">Baixo</td><td style="padding: 10px; border: 1px solid #ddd;">Sim</td><td style="padding: 10px; border: 1px solid #ddd;">Governo</td></tr>
+                    <tr style="background-color: #ffffff;"><td style="padding: 10px; border: 1px solid #ddd;">CDB 100% CDI</td><td style="padding: 10px; border: 1px solid #ddd;">~0,85% ao mês</td><td style="padding: 10px; border: 1px solid #ddd;">Baixo</td><td style="padding: 10px; border: 1px solid #ddd;">Não</td><td style="padding: 10px; border: 1px solid #ddd;">Sim</td></tr>
+                    <tr style="background-color: #f9f9f9;"><td style="padding: 10px; border: 1px solid #ddd;">LCI</td><td style="padding: 10px; border: 1px solid #ddd;">~0,8% ao mês</td><td style="padding: 10px; border: 1px solid #ddd;">Baixo</td><td style="padding: 10px; border: 1px solid #ddd;">Sim</td><td style="padding: 10px; border: 1px solid #ddd;">Sim</td></tr>
+                    <tr style="background-color: #ffffff;"><td style="padding: 10px; border: 1px solid #ddd;">LCA</td><td style="padding: 10px; border: 1px solid #ddd;">~0,8% ao mês</td><td style="padding: 10px; border: 1px solid #ddd;">Baixo</td><td style="padding: 10px; border: 1px solid #ddd;">Sim</td><td style="padding: 10px; border: 1px solid #ddd;">Sim</td></tr>
+                    <tr style="background-color: #f9f9f9;"><td style="padding: 10px; border: 1px solid #ddd;">Poupança</td><td style="padding: 10px; border: 1px solid #ddd;">~0,5% ao mês</td><td style="padding: 10px; border: 1px solid #ddd;">Muito Baixo</td><td style="padding: 10px; border: 1px solid #ddd;">Sim</td><td style="padding: 10px; border: 1px solid #ddd;">Sim</td></tr>
+                    <tr style="background-color: #ffffff;"><td style="padding: 10px; border: 1px solid #ddd;">Debêntures Incentivadas</td><td style="padding: 10px; border: 1px solid #ddd;">~1,2% ao mês</td><td style="padding: 10px; border: 1px solid #ddd;">Médio</td><td style="padding: 10px; border: 1px solid #ddd;">Sim</td><td style="padding: 10px; border: 1px solid #ddd;">Não</td></tr>
+                    <tr style="background-color: #f9f9f9;"><td style="padding: 10px; border: 1px solid #ddd;">Fundos de Renda Fixa</td><td style="padding: 10px; border: 1px solid #ddd;">~0,8% ao mês</td><td style="padding: 10px; border: 1px solid #ddd;">Baixo</td><td style="padding: 10px; border: 1px solid #ddd;">Não</td><td style="padding: 10px; border: 1px solid #ddd;">Não</td></tr>
+                    <tr style="background-color: #ffffff;"><td style="padding: 10px; border: 1px solid #ddd;">Ações (Ibovespa)</td><td style="padding: 10px; border: 1px solid #ddd;">Variável</td><td style="padding: 10px; border: 1px solid #ddd;">Alto</td><td style="padding: 10px; border: 1px solid #ddd;">Não</td><td style="padding: 10px; border: 1px solid #ddd;">Não</td></tr>
+                    <tr style="background-color: #f9f9f9;"><td style="padding: 10px; border: 1px solid #ddd;">FIIs (Tijolo)</td><td style="padding: 10px; border: 1px solid #ddd;">~0,8% ao mês</td><td style="padding: 10px; border: 1px solid #ddd;">Médio</td><td style="padding: 10px; border: 1px solid #ddd;">Sim</td><td style="padding: 10px; border: 1px solid #ddd;">Não</td></tr>
+                    <tr style="background-color: #ffffff;"><td style="padding: 10px; border: 1px solid #ddd;">FIIs (Papel)</td><td style="padding: 10px; border: 1px solid #ddd;">~0,9% ao mês</td><td style="padding: 10px; border: 1px solid #ddd;">Médio</td><td style="padding: 10px; border: 1px solid #ddd;">Sim</td><td style="padding: 10px; border: 1px solid #ddd;">Não</td></tr>
+                    <tr style="background-color: #f9f9f9;"><td style="padding: 10px; border: 1px solid #ddd;">ETFs (Ibovespa)</td><td style="padding: 10px; border: 1px solid #ddd;">Variável</td><td style="padding: 10px; border: 1px solid #ddd;">Alto</td><td style="padding: 10px; border: 1px solid #ddd;">Não</td><td style="padding: 10px; border: 1px solid #ddd;">Não</td></tr>
+                    <tr style="background-color: #ffffff;"><td style="padding: 10px; border: 1px solid #ddd;">ETFs (S&P 500)</td><td style="padding: 10px; border: 1px solid #ddd;">Variável</td><td style="padding: 10px; border: 1px solid #ddd;">Alto</td><td style="padding: 10px; border: 1px solid #ddd;">Não</td><td style="padding: 10px; border: 1px solid #ddd;">Não</td></tr>
+                    <tr style="background-color: #f9f9f9;"><td style="padding: 10px; border: 1px solid #ddd;">Bitcoin</td><td style="padding: 10px; border: 1px solid #ddd;">Variável</td><td style="padding: 10px; border: 1px solid #ddd;">Muito Alto</td><td style="padding: 10px; border: 1px solid #ddd;">Não</td><td style="padding: 10px; border: 1px solid #ddd;">Não</td></tr>
+                    <tr style="background-color: #ffffff;"><td style="padding: 10px; border: 1px solid #ddd;">Ethereum</td><td style="padding: 10px; border: 1px solid #ddd;">Variável</td><td style="padding: 10px; border: 1px solid #ddd;">Muito Alto</td><td style="padding: 10px; border: 1px solid #ddd;">Não</td><td style="padding: 10px; border: 1px solid #ddd;">Não</td></tr>
+                    <tr style="background-color: #f9f9f9;"><td style="padding: 10px; border: 1px solid #ddd;">Fundos Multimercados</td><td style="padding: 10px; border: 1px solid #ddd;">Variável</td><td style="padding: 10px; border: 1px solid #ddd;">Médio/Alto</td><td style="padding: 10px; border: 1px solid #ddd;">Não</td><td style="padding: 10px; border: 1px solid #ddd;">Não</td></tr>
+                    <tr style="background-color: #ffffff;"><td style="padding: 10px; border: 1px solid #ddd;">Fundos de Ações</td><td style="padding: 10px; border: 1px solid #ddd;">Variável</td><td style="padding: 10px; border: 1px solid #ddd;">Alto</td><td style="padding: 10px; border: 1px solid #ddd;">Não</td><td style="padding: 10px; border: 1px solid #ddd;">Não</td></tr>
+                    <tr style="background-color: #f9f9f9;"><td style="padding: 10px; border: 1px solid #ddd;">Small Caps</td><td style="padding: 10px; border: 1px solid #ddd;">Variável</td><td style="padding: 10px; border: 1px solid #ddd;">Alto</td><td style="padding: 10px; border: 1px solid #ddd;">Não</td><td style="padding: 10px; border: 1px solid #ddd;">Não</td></tr>
+                    <tr style="background-color: #ffffff;"><td style="padding: 10px; border: 1px solid #ddd;">FIIs de Shopping</td><td style="padding: 10px; border: 1px solid #ddd;">~0,8% ao mês</td><td style="padding: 10px; border: 1px solid #ddd;">Médio</td><td style="padding: 10px; border: 1px solid #ddd;">Sim</td><td style="padding: 10px; border: 1px solid #ddd;">Não</td></tr>
+                </tbody>
+            </table>
+        </section>
+        <section id="blog">
+            <h2>Últimas Notícias</h2>
+            <p>Mantenha-se informado sobre as movimentações do mercado em tempo real.</p>
+            <ul style="list-style: none; padding: 0;">
+                <li style="margin-bottom: 15px; border-bottom: 1px solid #eee; padding-bottom: 10px;">
+                    <small style="color: #7f8c8d;">19/12/2026 18:37</small><br>
+                    <a href="https://valor.globo.com/financas/noticia/2026/12/18/manha-no-mercado-cautela-com-fiscal-persiste-apos-aprovacao-do-orcamento-de-2027-e-apetite-a-risco-perde-forca-no-exterior.ghtml" style="font-weight: bold; color: #2980b9; text-decoration: none;">Manhã no mercado: Cautela com fiscal persiste após aprovação do Orçamento de 2027 e apetite a risco perde força no exterior | Finanças | Valor Econômico</a>
+                </li>
+                <li style="margin-bottom: 15px; border-bottom: 1px solid #eee; padding-bottom: 10px;">
+                    <small style="color: #7f8c8d;">19/12/2026 18:37</small><br>
+                    <a href="https://www.infomoney.com.br/mercados/" style="font-weight: bold; color: #2980b9; text-decoration: none;">Mercados - Últimas notícias | InfoMoney</a>
+                </li>
+                <li style="margin-bottom: 15px; border-bottom: 1px solid #eee; padding-bottom: 10px;">
+                    <small style="color: #7f8c8d;">19/12/2026 18:37</small><br>
+                    <a href="https://www.bloomberglinea.com.br/" style="font-weight: bold; color: #2980b9; text-decoration: none;">Últimas notícias do Brasil em economia, negócios, finanças e LATAM em tempo real - Bloomberg Línea</a>
+                </li>
+                <li style="margin-bottom: 15px; border-bottom: 1px solid #eee; padding-bottom: 10px;">
+                    <small style="color: #7f8c8d;">19/12/2026 18:37</small><br>
+                    <a href="https://www.infomoney.com.br/economia/" style="font-weight: bold; color: #2980b9; text-decoration: none;">Economia</a>
+                </li>
+                <li style="margin-bottom: 15px; border-bottom: 1px solid #eee; padding-bottom: 10px;">
+                    <small style="color: #7f8c8d;">19/12/2026 18:37</small><br>
+                    <a href="https://g1.globo.com/economia/" style="font-weight: bold; color: #2980b9; text-decoration: none;">g1 Economia – Educação financeira, a cotação do dólar e as notícias do mercado</a>
+                </li>
+            </ul>
+        </section>
+        <section class="affiliate-section">
+            <h2>Ferramentas Recomendadas</h2>
+            <p>Melhore sua gestão financeira com as ferramentas que eu utilizo:</p>
+            <div class="affiliate-grid">
+                <div class="affiliate-card">
+                    <h3>Planilha de Controle</h3>
+                    <p>Organize suas despesas mensais automaticamente.</p>
+                    <a href="#" class="btn-affiliate">Ver Detalhes</a>
+                </div>
+                <div class="affiliate-card">
+                    <h3>Curso de Investimentos</h3>
+                    <p>Aprenda a investir do zero com especialistas.</p>
+                    <a href="#" class="btn-affiliate">Saiba Mais</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/main.js"></script>
+<div class="ad-slot" style="max-width: 728px; height: 90px; background: #eee; margin: 10px auto; border: 1px dashed #ccc; display: flex; align-items: center; justify-content: center; font-size: 0.8em; color: #666;">
+    [Espaço para Anúncio Google AdSense - Banner Inferior]
+</div>
+</body>
+</html>
