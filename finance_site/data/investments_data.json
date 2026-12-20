@@ -1,0 +1,76 @@
+{
+    "tendencias": "Os 20 investimentos mais realizados este mês são: Tesouro Selic, CDB 110% CDI, LCI, LCA, FIIs de Papel, Bitcoin, Ethereum, Ações de Dividendos, ETFs de S&P 500, Fundos Imobiliários de Tijolo, Tesouro IPCA, Debêntures Incentivadas, Small Caps, Fundos Multimercados, ETFs de Ibovespa, Crowdfunding, Previdência Privada, Ações de Crescimento, Criptoativos de Nicho e Fundos de Ações.",
+    "investimentos": [
+        {
+            "ativo": "Tesouro Selic",
+            "rendimento": "~0,8% ao mês",
+            "risco": "Baixo",
+            "isencao": "Sim",
+            "garantia": "Governo"
+        },
+        {
+            "ativo": "Tesouro IPCA+",
+            "rendimento": "~0,6% + Inflação",
+            "risco": "Baixo",
+            "isencao": "Sim",
+            "garantia": "Governo"
+        },
+        {
+            "ativo": "CDB 110% CDI",
+            "rendimento": "~0,88% ao mês",
+            "risco": "Baixo",
+            "isencao": "Não",
+            "garantia": "Sim"
+        },
+        {
+            "ativo": "LCI / LCA",
+            "rendimento": "~0,85% ao mês",
+            "risco": "Baixo",
+            "isencao": "Sim",
+            "garantia": "Sim"
+        },
+        {
+            "ativo": "FIIs (Papel/Tijolo)",
+            "rendimento": "~0,85% a 1% ao mês",
+            "risco": "Médio",
+            "isencao": "Sim (Dividendos)",
+            "garantia": "Não"
+        },
+        {
+            "ativo": "Ações (Blue Chips)",
+            "rendimento": "Variável (Dividendos)",
+            "risco": "Alto",
+            "isencao": "Não",
+            "garantia": "Não"
+        },
+        {
+            "ativo": "ETFs (IVVB11 / BOVA11)",
+            "rendimento": "Variável (Mercado)",
+            "risco": "Alto",
+            "isencao": "Não",
+            "garantia": "Não"
+        },
+        {
+            "ativo": "Cripto (Bitcoin / ETH)",
+            "rendimento": "Alta Volatilidade",
+            "risco": "Muito Alto",
+            "isencao": "Não",
+            "garantia": "Não"
+        },
+        {
+            "ativo": "Debêntures Incentivadas",
+            "rendimento": "~1,2% ao mês",
+            "risco": "Médio",
+            "isencao": "Sim",
+            "garantia": "Não"
+        },
+        {
+            "ativo": "Small Caps",
+            "rendimento": "Variável",
+            "risco": "Alto",
+            "isencao": "Não",
+            "garantia": "Não"
+        }
+    ],
+    "ultima_atualizacao": "19/12/2026 22:15:44"
+}
